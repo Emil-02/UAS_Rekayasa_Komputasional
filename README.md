@@ -24,5 +24,16 @@ Proyek ini bertujuan untuk melakukan analisis sentimen terhadap ulasan pengguna 
 2. Jalankan notebook `SVM_Gabungan.ipynb` langkah demi langkah.
 3. Untuk melakukan scraping ulang, jalankan skrip di dalam folder `Scraping/`.
 
+## Referensi
+
+Berkas PDF jurnal tidak disertakan di repositori ini karena hak ciptanya milik penulis dan penerbit. Silakan unduh dari situs jurnal masing-masing.
+
+1. Saputro, W. E., Yuana, H., & Puspitasari, W. D. (2023). Analisis Sentimen Pengguna Dompet Digital DANA pada Kolom Komentar Google Play Store dengan Metode Klasifikasi Support Vector Machine. *JATI (Jurnal Mahasiswa Teknik Informatika)*, 7(2).
+2. Vamilina, V., & Novita, R. (2023). Analisis Sentimen E-Wallet Menggunakan Support Vector Machine Berbasis Particle Swarm Optimization. *Building of Informatics, Technology and Science (BITS)*, 5(1), 40–48. https://doi.org/10.47065/bits.v5i1.3526
+3. Silalahi, W., & Hartanto, A. (2023). Klasifikasi Sentimen Support Vector Machine Berbasis Optimasi Menyambut Pemilu 2024. *Jurnal Riset Sains dan Teknologi*, 7(2), 245–255. https://doi.org/10.30595/jrst.v7i2.18133
+4. Prananditaa, A. A. G. A., & Widiarthaa, I. M. (2025). Optimasi Metode Support Vector Machine (SVM) Mengunakan Particle Swarm Optimization pada Permasalahan Klasifikasi Diabetes. *JNATIA (Jurnal Nasional Teknologi Informasi dan Aplikasinya)*, 3(4), 879–888.
+5. Alva, I. G. P., & Zuliarso, E. (2025). Analisis Sentimen Berdasarkan Ulasan Google Play Store pada Aplikasi DANA Menggunakan Metode Support Vector Machine (SVM). *Journal of Information Technology and Computer Science (INTECOMS)*, 8(5).
+6. Cahya, I. T., Irma, A., Ali, I., Nurdiawan, O., & Martanto. (2026). Analisis Sentimen Ulasan Aplikasi DANA di Play Store Menggunakan Support Vector Machine. *JITET (Jurnal Informatika dan Teknik Elektro Terapan)*, 14(2). https://doi.org/10.23960/jitet.v14i2.9473
+
 ## Kontributor
 - Kelompok 4 (Kelas F) - UAS Rekayasa Komputasional
